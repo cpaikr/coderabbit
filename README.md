@@ -38,6 +38,16 @@ Automatic reviews are disabled by default. Add the `coderabbit-review` label to
 a pull request to request a review. Later pushes are not reviewed
 automatically; comment `@coderabbitai review` to request another review.
 
+### Who can trigger a review
+
+- Applying `coderabbit-review` requires Triage, Write, Maintain, or Admin access
+  to the repository. Ordinary external contributors cannot apply it.
+- An outside collaborator with Triage or higher access can apply the label and
+  trigger a review even though they are not an organization member.
+- Comment interactions such as `@coderabbitai review` are restricted to
+  `cpaikr` organization members by `chat.allow_non_org_members: false`.
+- The comment restriction does not affect label-triggered reviews.
+
 To inspect the effective configuration and the source of each value, comment
 the following on a pull request:
 
