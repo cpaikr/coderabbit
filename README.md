@@ -16,7 +16,6 @@ To override selected settings while retaining the organization defaults, add a
 inheritance: true
 
 reviews:
-  profile: chill
   path_instructions:
     - path: "src/api/**"
       instructions: "Ensure backward compatibility."
@@ -34,9 +33,14 @@ When inheritance is enabled:
 
 ## Review workflow
 
-Automatic reviews are disabled by default. Add the `coderabbit-review` label to
-a pull request to request a review. Later pushes are not reviewed
-automatically; comment `@coderabbitai review` to request another review.
+Skip the `coderabbit-review` label on routine PRs. For high-risk changes or
+an explicit review request, add the label once the PR is ready. The
+[`chill` profile](https://docs.coderabbit.ai/pr-reviews/review-style) allows
+critical, major and minor findings inline. CodeRabbit may collapse lower
+priority comments on large reviews.
+
+Opening a PR or pushing more commits does not trigger a review by default.
+To request another pass explicitly, comment `@coderabbitai review`.
 
 ### Who can trigger a review
 

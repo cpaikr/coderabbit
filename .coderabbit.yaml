@@ -1,8 +1,8 @@
 # yaml-language-server: $schema=https://coderabbit.ai/integrations/schema.v2.json
 
 reviews:
-  # Comprehensive feedback, including style and best-practice suggestions.
-  profile: assertive
+  # Include minor findings without routine style suggestions.
+  profile: chill
   request_changes_workflow: false
 
   # Keep generated summaries with the rest of CodeRabbit's review output.
